@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BooksRez — Multi-LLC Real Estate Bookkeeping</title>
-<meta name="description" content="The fastest, easiest way to keep clean books for every LLC. Specialized bookkeeping for real-estate investors who hold property across multiple LLCs — a year-end Form 8825 packet per entity your CPA will trust.">
+<meta name="description" content="The fastest, easiest way to keep clean books for every LLC. Specialized bookkeeping for real-estate investors who hold property across multiple LLCs — a complete year-end tax packet per entity your CPA will trust.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -53,13 +53,15 @@ header{position:sticky;top:0;background:rgba(247,246,241,.94);backdrop-filter:bl
 .nav-links a{font-size:15px;font-weight:500;text-decoration:none;color:var(--ink-soft)}
 .nav-links a:hover{color:var(--green)}
 .nav-cta{font-size:14px;padding:9px 16px}
+.nav-links a.btn-primary{color:#fff}
 @media(max-width:760px){.nav-links a:not(.btn){display:none}}
 
 /* Hero */
 .hero{border-top:none;padding:60px 0 72px}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
 @media(max-width:880px){.hero-grid{grid-template-columns:1fr;gap:40px}}
-.hero .eyebrow{margin-bottom:16px}
+.hero .eyebrow{margin-bottom:18px;font-size:16px;letter-spacing:.08em;color:var(--green-deep)}
+@media(max-width:520px){.hero .eyebrow{font-size:14px}}
 .hero h1{font-size:clamp(34px,5vw,52px);margin-bottom:20px}
 .hero h1 em{font-style:normal;color:var(--green)}
 .hero p.sub{font-size:19px;color:var(--ink-soft);margin-bottom:30px;max-width:34em}
@@ -169,7 +171,7 @@ footer p{max-width:56em;margin-top:14px}
       <a href="#demo">Demo</a>
       <a href="#cpas">For CPAs</a>
       <a href="#faq">FAQ</a>
-      <a class="btn btn-primary nav-cta" href="#checkup">Free 8825 check-up</a>
+      <a class="btn btn-primary nav-cta" href="#checkup">Free evaluation</a>
     </nav>
   </div>
 </header>
@@ -180,11 +182,11 @@ footer p{max-width:56em;margin-top:14px}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Built by investors, for investors · Focused only on multi-LLC real estate</p>
+      <p class="eyebrow">Made for investors, by investors · Focused only on multi-LLC real estate owners</p>
       <h1>Ten LLCs. One credit card. <em>Clean books for every entity.</em></h1>
-      <p class="sub">The fastest, easiest way to keep clean books for every LLC. We do one thing: bookkeeping for real-estate investors who hold property across multiple LLCs. Every entity gets its own complete books — P&amp;L, balance sheet, and a year-end Form 8825 packet your CPA will actually trust.</p>
+      <p class="sub">The fastest, easiest way to keep clean books for every LLC. We do one thing: bookkeeping for real-estate investors who hold property across multiple LLCs. Every entity gets its own complete books — P&amp;L, balance sheet, and a year-end tax packet your CPA will actually trust.</p>
       <div class="hero-ctas">
-        <a class="btn btn-primary" href="#checkup">Get the free 8825 check-up</a>
+        <a class="btn btn-primary" href="#checkup">Free 30-minute evaluation</a>
         <a class="btn btn-ghost" href="#demo">Watch the 60-second demo</a>
       </div>
     </div>
@@ -236,7 +238,7 @@ footer p{max-width:56em;margin-top:14px}
       <div class="step">
         <div class="n">STEP 3</div>
         <h3>Every LLC gets real books</h3>
-        <p>A standalone P&amp;L and balance sheet per entity, reconciled to the bank, every month — and at year end, a per-LLC tax packet: Form 8825 line values, Schedule L, capital accounts, and an export ordered to match TurboTax Business. Hand it to your CPA, or file yourself.</p>
+        <p>A standalone P&amp;L and balance sheet per entity, reconciled to the bank, every month — and at year end, a complete per-LLC tax packet with everything your CPA needs, exported in the order that matches TurboTax Business. Hand it to your CPA, or file yourself.</p>
       </div>
     </div>
   </div>
@@ -255,10 +257,10 @@ footer p{max-width:56em;margin-top:14px}
         <span class="play"><span><svg width="24" height="24" viewBox="0 0 24 24" fill="#175A43"><path d="M8 5v14l11-7z"/></svg></span></span>
         <span class="vid-label">The 60-second demo — one charge, ten LLCs</span>
       </div>
-      <div class="vid" data-yt="YOUTUBE_ID_2" tabindex="0" role="button" aria-label="Play: The year-end 8825 packet">
+      <div class="vid" data-yt="YOUTUBE_ID_2" tabindex="0" role="button" aria-label="Play: The year-end tax packet">
         <img src="https://i.ytimg.com/vi/YOUTUBE_ID_2/hqdefault.jpg" alt="" loading="lazy">
         <span class="play"><span><svg width="24" height="24" viewBox="0 0 24 24" fill="#175A43"><path d="M8 5v14l11-7z"/></svg></span></span>
-        <span class="vid-label">The year-end 8825 packet, one click</span>
+        <span class="vid-label">The year-end tax packet, one click</span>
       </div>
     </div>
   </div>
@@ -345,9 +347,9 @@ footer p{max-width:56em;margin-top:14px}
 <!-- ============ CLOSING CTA / FORM ============ -->
 <section class="checkup" id="checkup">
   <div class="wrap">
-    <p class="eyebrow">Free 8825 check-up</p>
+    <p class="eyebrow">Free 30-minute evaluation</p>
     <h2>Multiple LLCs? Let's look at last year's return.</h2>
-    <p class="prose">Get the free 8825 check-up — send last year's return and we'll show you exactly what clean, separable books would change.</p>
+    <p class="prose">Book a free 30-minute evaluation — send last year's return and we'll show you exactly what clean, separable books would change, entity by entity.</p>
 
     <!-- FORM ENDPOINT: create a free form at https://formspree.io, then replace YOUR_FORM_ID.
          (Or point action at a Cloudflare Pages Function, e.g. action="/api/checkup".) -->
